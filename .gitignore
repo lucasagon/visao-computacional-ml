@@ -1,0 +1,34 @@
+# Ambiente e segredos
+.env
+.venv/
+venv/
+env/
+
+# Memória operacional (diretrizes do template)
+projects_memory.md
+prompts_location.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modelos e artefatos de treino
+*.h5
+*.keras
+*.pkl
+*.pt
+checkpoints/
+outputs/
+
+# SO / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
